@@ -1,3 +1,16 @@
+     
+
+I created a new project in MIT App Inventor and named it HelloPurr.
+<img width="1593" height="824" alt="Screenshot 2025-08-31 185156" src="https://github.com/user-attachments/assets/10bd4574-afb6-42fa-99ca-5e3abf7371a2" />
+
+Next I dragged a button on the screen and named it Skywalker, then I dragged a sound block and uploaded a sound from my computer. 
+<img width="1590" height="799" alt="Screenshot 2025-08-31 185956" src="https://github.com/user-attachments/assets/b6f6c35f-30b4-412f-b88d-e6a3425276c2" />
+
+Then I opened Blocks and dragged out the "when Skywalker.click do" and "call Sound1.Play" to combine them so that pressing the Skywalker button plays the sound.
+<img width="1584" height="812" alt="Screenshot 2025-08-31 191447" src="https://github.com/user-attachments/assets/009f2b6e-7134-458e-b978-4981e3ede294" />
+<img width="1587" height="803" alt="Screenshot 2025-08-31 192352" src="https://github.com/user-attachments/assets/1a739b97-d0d0-4113-bd6e-e5ef797339d4" />
+
+
      Developing an application today requires more than just programming skills—it requires an understanding of the business problem, the target user, and how the app will fit into a connected ecosystem. Most modern apps are designed to be cloud-connected for features like authentication, data synchronization, and analytics. However, there are still examples of offline-first apps, such as calculators or single-player games, which function without an internet connection. Even in those cases, developers often plan for intermittent connectivity and synchronization when users go back online (Al-Fedaghi, 2020).
 
      User research is one of the most important business concepts in app development. Understanding the needs, behaviors, and pain points of end users ensures that the app solves real problems and aligns with user expectations. As Asri et al. (2023) note, applying structured user research methods is central to creating a positive user experience. Similarly, Kankainen et al. (2012) emphasize that developers must integrate research methods into the design process to translate technical features into meaningful value for end users.
