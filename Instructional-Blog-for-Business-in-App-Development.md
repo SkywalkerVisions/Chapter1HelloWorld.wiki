@@ -8,7 +8,10 @@ In completing this module, I practiced using MIT App Inventor to create a beginn
 
 In summary, app development is not only about building software but also about aligning technology with business strategy. By combining user research, cloud architecture, and thoughtful monetization, developers can ensure that their applications thrive in today’s competitive app ecosystem.
 
+
+
 References
+
 Al-Fedaghi, S. (2020). Mobile app development: Current trends and future prospects. Information and Software Technology, 122, 106281. https://doi.org/10.1016/j.infsof.2020.106281
 
 AppBuilder. (2025). 2025 app development trends. [https://www.appbuilder.dev/2025-app-development-trends](https://www.appbuilder.dev/2025-app-development-trends?utm_source=chatgpt.com)
