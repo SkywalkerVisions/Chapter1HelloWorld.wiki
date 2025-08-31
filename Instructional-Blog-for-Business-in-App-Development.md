@@ -10,6 +10,7 @@ Then I opened Blocks and dragged out the "when Skywalker.click do" and "call Sou
 <img width="1584" height="812" alt="Screenshot 2025-08-31 191447" src="https://github.com/user-attachments/assets/009f2b6e-7134-458e-b978-4981e3ede294" />
 <img width="1587" height="803" alt="Screenshot 2025-08-31 192352" src="https://github.com/user-attachments/assets/1a739b97-d0d0-4113-bd6e-e5ef797339d4" />
 
+HelloPurr.aia
 
      Developing an application today requires more than just programming skills—it requires an understanding of the business problem, the target user, and how the app will fit into a connected ecosystem. Most modern apps are designed to be cloud-connected for features like authentication, data synchronization, and analytics. However, there are still examples of offline-first apps, such as calculators or single-player games, which function without an internet connection. Even in those cases, developers often plan for intermittent connectivity and synchronization when users go back online (Al-Fedaghi, 2020).
 
